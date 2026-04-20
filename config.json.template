@@ -1,0 +1,19 @@
+{
+  "headless": false,
+  "sap_url": "https://YOUR-SAP-FIORI-URL/sap/bc/ui2/flp/FioriLaunchpad.html",
+  "base_path": "\\\\SERVER\\SHARE",
+  "empresas": [
+    "EMPRESA_A",
+    "EMPRESA_B",
+    "EMPRESA_C"
+  ],
+  "gl_accounts": {
+    "bank_expense_debit": "XXXXXXXX",
+    "auto_income_credit": "XXXXXXXX"
+  },
+  "special_company_code": "",
+  "pep_codes": {
+    "despesas": "YOUR_PEP_CODE_DESPESAS",
+    "rendimento": "YOUR_PEP_CODE_RENDIMENTO"
+  }
+}

@@ -1,0 +1,27 @@
+# Private config — copy config.json.template to config.json and fill in your values
+config.json
+
+# SAP session tokens — treated as credentials
+auth_state*.json
+
+# Runtime state
+status.txt
+
+# Downloaded/processed files
+Remessas para importar/
+*.xlsx
+
+# Logs
+Logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+*.spec
